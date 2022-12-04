@@ -13,14 +13,14 @@
     <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/9%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89-%EC%82%AC%ED%95%AD-(2022-11-10~2022-11-16)">9주차 (2022/11/10~2022/11/16)</a></li>
     <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/10%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89-%EC%82%AC%ED%95%AD-(2022-11-17~2022-11-23)">10주차 (2022/11/17~2022/11/23)</a></li>
     <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/11%EC%A3%BC%EC%B0%A8-%EC%A7%84%ED%96%89-%EC%82%AC%ED%95%AD-(2022-11-24~2022-11-30)">11주차 (2022/11/24~2022/11/30)</a></li>
-    <li><a href="">12주차 (2022/12/01~2022/12/07) [기말 발표](작성 예정)</a></li>
+    <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/%EA%B8%B0%EB%A7%90%EA%B3%A0%EC%82%AC-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">12주차 (2022/12/01~2022/12/07) [기말 발표](작성 예정)</a></li>
   </ul>
 </details>
 <details>
   <summary><h3>📣 발표 자료</h3></summary>
   <ul>
     <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">중간 발표 자료</a></li>
-    <li><a href="">기말 발표 자료(작성 예정)</a></li>
+    <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/%EA%B8%B0%EB%A7%90%EA%B3%A0%EC%82%AC-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">기말 발표 자료(작성 예정)</a></li>
   </ul>
 </details>
 <details>
