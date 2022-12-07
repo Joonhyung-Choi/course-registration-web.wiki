@@ -20,7 +20,7 @@
   <summary><h3>📣 발표 자료</h3></summary>
   <ul>
     <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">중간 발표 자료</a></li>
-    <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/%EA%B8%B0%EB%A7%90%EA%B3%A0%EC%82%AC-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">기말 발표 자료(작성 예정)</a></li>
+    <li><a href="https://github.com/Joonhyung-Choi/course-registration-web/wiki/%EA%B8%B0%EB%A7%90%EA%B3%A0%EC%82%AC-%EB%B0%9C%ED%91%9C-%EC%9E%90%EB%A3%8C">기말 발표 자료</a></li>
   </ul>
 </details>
 <details>
