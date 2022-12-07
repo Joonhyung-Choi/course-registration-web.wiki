@@ -11,5 +11,9 @@
 ### API 통신
 ![api통신성공화면](https://user-images.githubusercontent.com/96721141/206136803-550498b1-6002-4fea-950f-a3aa8c273302.png)
 
+### proxy-middleware
+![프록시미들웨어_설정](https://user-images.githubusercontent.com/96721141/206139457-a2b4d940-32be-43a7-a353-8dc557a10efb.png)
+
+
 ## 수강신청 아키텍처
 ![수강신청매커니즘](https://user-images.githubusercontent.com/96721141/206114022-15cd2453-9323-4492-b3d4-fae9ceff3c02.png)
