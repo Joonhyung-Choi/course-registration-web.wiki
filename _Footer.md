@@ -5,4 +5,4 @@
 
 ***
 ## 수강신청 아키텍처
-![수강신청매커니즘](https://user-images.githubusercontent.com/96721141/206110726-6aec9d3d-387c-407a-be7f-f8bfcdc0b54f.png)
+![수강신청매커니즘](https://user-images.githubusercontent.com/96721141/206114022-15cd2453-9323-4492-b3d4-fae9ceff3c02.png)
